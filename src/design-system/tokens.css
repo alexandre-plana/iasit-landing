@@ -1,0 +1,51 @@
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --iasit-bg: rgb(26, 26, 24);
+  --iasit-bg-elevated: rgb(33, 33, 31);
+  --iasit-card: rgb(36, 36, 34);
+  --iasit-card-hover: rgb(42, 42, 40);
+  --iasit-border: rgb(53, 53, 51);
+  --iasit-border-strong: rgb(62, 62, 59);
+
+  /* Text */
+  --iasit-fg: rgb(232, 232, 227);
+  --iasit-fg-muted: rgb(180, 180, 174);
+  --iasit-fg-faint: rgb(107, 107, 102);
+
+  /* Semantic colors */
+  --iasit-run: rgb(217, 119, 87);
+  --iasit-run-dim: rgba(217, 119, 87, 0.15);
+  --iasit-verify: rgb(113, 148, 158);
+  --iasit-verify-dim: rgba(113, 148, 158, 0.15);
+  --iasit-fix: rgb(195, 162, 110);
+  --iasit-fix-dim: rgba(195, 162, 110, 0.12);
+  --iasit-ok: rgb(113, 163, 104);
+  --iasit-ok-dim: rgba(113, 163, 104, 0.12);
+  --iasit-finding: rgb(200, 80, 84);
+  --iasit-finding-dim: rgba(200, 80, 84, 0.1);
+  --iasit-memory: rgb(166, 139, 165);
+  --iasit-memory-dim: rgba(166, 139, 165, 0.08);
+
+  /* Typography */
+  --iasit-font-sans: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --iasit-font-serif: "Instrument Serif", Georgia, serif;
+  --iasit-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Radius */
+  --iasit-radius-xs: 4px;
+  --iasit-radius-sm: 6px;
+  --iasit-radius-md: 8px;
+  --iasit-radius-lg: 10px;
+  --iasit-radius-xl: 14px;
+
+  /* Layout */
+  --iasit-content: 1120px;
+  --iasit-page-pad: 2rem;
+
+  /* Motion */
+  --iasit-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --iasit-fast: 150ms;
+  --iasit-med: 300ms;
+}

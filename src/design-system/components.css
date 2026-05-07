@@ -1,0 +1,126 @@
+.page {
+  min-height: 100vh;
+  background: var(--iasit-bg);
+  color: var(--iasit-fg);
+}
+
+.section-shell {
+  max-width: var(--iasit-content);
+  margin: 0 auto;
+  padding-inline: var(--iasit-page-pad);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border: 1px solid var(--iasit-border);
+  border-radius: var(--iasit-radius-xs);
+  background: var(--iasit-card-hover);
+  color: var(--iasit-fg-faint);
+  padding: 1px 6px;
+  font-family: var(--iasit-font-mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.badge--run {
+  border-color: color-mix(in srgb, var(--iasit-run) 32%, transparent);
+  background: var(--iasit-run-dim);
+  color: var(--iasit-run);
+}
+
+.badge--verify {
+  border-color: color-mix(in srgb, var(--iasit-verify) 32%, transparent);
+  background: var(--iasit-verify-dim);
+  color: var(--iasit-verify);
+}
+
+.badge--fix {
+  border-color: color-mix(in srgb, var(--iasit-fix) 32%, transparent);
+  background: var(--iasit-fix-dim);
+  color: var(--iasit-fix);
+}
+
+.badge--ok {
+  border-color: color-mix(in srgb, var(--iasit-ok) 32%, transparent);
+  background: var(--iasit-ok-dim);
+  color: var(--iasit-ok);
+}
+
+.badge--finding {
+  border-color: color-mix(in srgb, var(--iasit-finding) 32%, transparent);
+  background: var(--iasit-finding-dim);
+  color: var(--iasit-finding);
+}
+
+.link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.link-button--primary {
+  height: 40px;
+  border-radius: 9px;
+  background: var(--iasit-run);
+  color: white;
+  padding: 0 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.link-button--ghost {
+  height: 40px;
+  border: 1px solid var(--iasit-border);
+  border-radius: 9px;
+  background: var(--iasit-card-hover);
+  color: var(--iasit-fg-muted);
+  padding: 0 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.link-button--small {
+  height: 30px;
+  border-radius: 7px;
+  padding: 0 14px;
+  font-size: 12px;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--iasit-fg-faint);
+  font-family: var(--iasit-font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kicker::before {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--iasit-run);
+}
+
+@keyframes iasitFadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes iasitFadeRight {
+  from { opacity: 0; transform: translateX(8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes iasitPulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
