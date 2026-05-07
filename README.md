@@ -28,6 +28,16 @@ npm run dev
 npm run build
 ```
 
+## GitHub Pages
+
+Ce dépôt est prêt pour un déploiement statique via GitHub Pages.
+
+1. Pousse le code sur la branche `main`.
+2. Dans GitHub, va dans `Settings` > `Pages`.
+3. Vérifie que la source est réglée sur `GitHub Actions`.
+
+Le workflow `.github/workflows/pages.yml` compile l'app Vite puis publie le contenu de `dist/` automatiquement.
+
 ## Tests
 
 ```bash
